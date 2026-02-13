@@ -369,11 +369,11 @@ MIT
 
 ## 👤 Author
 
-[Your Name]
+Harshada Vitthal Bhujbal
 
 ## 📧 Contact
 
-[Your Email]
+bhujbalharshada25@gmail.com
 
 ---
 
